@@ -4,7 +4,7 @@
 
 <p align="center">A home for screenshots. Capture, mark up and manage every snip on your Mac.<br>Free, and nothing ever leaves your Mac.</p>
 
-<p align="center"><a href="https://github.com/layoutguy/snip-app/releases/latest/download/Snip.dmg"><b>Download for Mac</b></a> · <a href="https://layoutguy.com">Website</a> · <a href="https://github.com/layoutguy/snip-app/releases">All versions</a><br>macOS 15 or later · Apple silicon and Intel</p>
+<p align="center"><a href="https://github.com/layoutguy/snip-app/releases/latest/download/Snip.dmg"><b>Download for Mac</b></a> · <a href="https://getsnip.vercel.app">Website</a> · <a href="https://github.com/layoutguy/snip-app/releases">All versions</a><br>macOS 15 or later · Apple silicon and Intel</p>
 
 ## Capture
 
@@ -48,5 +48,7 @@ Open the DMG and drag Snip to Applications. The first time, macOS may ask you to
 ## Made by layoutguy
 
 I design and build Snip on my own. It's free, and I don't make any money from it. Ideas and bug reports are always welcome at [hey@layoutguy.com](mailto:hey@layoutguy.com).
+
+If Snip saves you time, you can back its development on [Ko-fi](https://ko-fi.com/layoutguy).
 
 — [@layoutguy](https://layoutguy.com)

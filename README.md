@@ -49,6 +49,6 @@ Open the DMG and drag Snip to Applications. The first time, macOS may ask you to
 
 I design and build Snip on my own. It's free, and I don't make any money from it. Ideas and bug reports are always welcome at [hey@layoutguy.com](mailto:hey@layoutguy.com).
 
-If Snip saves you time, you can back its development on [Ko-fi](https://ko-fi.com/layoutguy).
+If Snip saves you time, you can back its development on [Gumroad](https://theprateek.gumroad.com/coffee).
 
 — [@layoutguy](https://layoutguy.com)
